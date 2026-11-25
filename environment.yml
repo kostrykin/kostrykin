@@ -5,5 +5,6 @@ dependencies:
   - c-compiler
   - compilers
   - cxx-compiler
+  - clangxx_osx-arm64>=18  # [osx and arm64]
   - ruby
   - nodejs
