@@ -44,6 +44,10 @@ ul.publications li.publication .publication-journal-name {
     font-style: italic;
 }
 
+ul.publications li.publication .publication-journal-volume {
+    text-wrap: nowrap;
+}
+
 ul.publications li.publication .publication-proceedings-title {
     font-style: italic;
 }
