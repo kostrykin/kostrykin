@@ -11,7 +11,7 @@ items:
     packages:
       - hub.docker.com/r/kostrykin/galaxy-image-analysis/tags
     publications:
-      - kostrykin2026
+      - kostrykin2026a
     text: |
       Galaxy Image Analysis is a software suite for auomated analysis of cell microscopy images.
 
