@@ -15,6 +15,14 @@ icons:
 
 items:
 
+  - type: paper
+    project: galaxy
+    publication: kostrykin2026b
+    text: |
+      **November 2026.** Our article "Web-based Analysis of Microscopy Images with Galaxy Image Analysis" has been published in BMC Bioinformatics (Springer).
+
+      [Galaxy Image Analysis](/software#galaxy-image-analysis) is a software suite for web-based analysis of cell microscopy images. Since its start in 2016, it has grown to more than 60 tools over the past decade, covering the steps from image preprocessing and registration to segmentation, tracking, visualization, and quantification. The paper describes the software suite, a quantitative evaluation of the performance, and resource efficiency. Example applications from cell biology are also shown, including analysis of multi-modal image data and live-cell microscopy data.
+
   - type: galaxy
     project: galaxy
     title: 'Talks and Training at the ESG4Stars Workshop on Sustainable Research Computing with Galaxy: Workflows, Infrastructure and Practice'
