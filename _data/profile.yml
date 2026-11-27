@@ -73,6 +73,22 @@ affiliations:
 
 presentations:
 
+  - institution: ESG4Stars
+    format: talk
+    title: 'Galaxy Image Analysis: Efficient Tools and Methods for Sustainable Research'
+    month: 11
+    year: 2026
+    venue: Madrid, Spain
+    project: galaxy
+
+  - institution: ESG4Stars
+    format: talk
+    title: 'Galaxy for Bioimage Analysis: Workflows, Tools, and FAIR practices'
+    month: 11
+    year: 2026
+    venue: Madrid, Spain
+    project: galaxy
+
   - institution: Galaxy Community Conference
     format: talk
     title: 'Galaxy Image Analysis: A Decade of Development for Cell Microscopy Image Analysis and Beyond'
@@ -149,6 +165,11 @@ presentations:
 teaching:
 
   - description: |
+      **[Workshop on sustainable research computing with Galaxy Image Analysis](https://galaxyproject.org/events/2026-10-08-esg4stars-madrid) (2026)**,
+      ESG4Stars Project, Madrid, Spain.
+    project: galaxy
+
+  - description: |
       **Workshops on Galaxy Image Analysis (2026)** for
       [EMBL EBI Course on Microscopy Data Analysis](https://www.ebi.ac.uk/training/events/microscopy-data-analysis-2026/#vf-tabs__section--tab2) and
       [Euro-BioImaging Image Data Community Days 2026](https://www.eurobioimaging.eu/events/image-data-community-days-2026).
@@ -162,7 +183,8 @@ teaching:
     project: galaxy
 
   - description: |
-      **Organization of ([2023](https://www.bioquant.uni-heidelberg.de/groups/rohr/micria-2023)) and Teaching within ([2019](https://www.bioquant.uni-heidelberg.de/groups/rohr/micria-2019), [2023](https://www.bioquant.uni-heidelberg.de/groups/rohr/micria-2023)) the training course** "Microscopy Image Analysis", de.NBI Project, HD-HuB.
+      **Organization of ([2023](https://www.bioquant.uni-heidelberg.de/groups/rohr/micria-2023)) and Teaching within ([2019](https://www.bioquant.uni-heidelberg.de/groups/rohr/micria-2019), [2023](https://www.bioquant.uni-heidelberg.de/groups/rohr/micria-2023)) the training course** "Microscopy Image Analysis",
+      de.NBI Project, HD-HuB, Heidelberg, Germany.
     project: galaxy
 
   - description: |

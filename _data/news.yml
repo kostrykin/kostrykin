@@ -15,6 +15,17 @@ icons:
 
 items:
 
+  - type: galaxy
+    project: galaxy
+    title: 'Talks and Training at the ESG4Stars Workshop on Sustainable Research Computing with Galaxy: Workflows, Infrastructure and Practice'
+    cover: /assets/esg4stars2026.jpg
+    text: |
+      **November 2026.** Dr. Kostrykin contributed two talks to a workshop on [Sustainable Research Computing with Galaxy: Workflows, Infrastructure and Practice](https://galaxyproject.org/events/2026-10-08-esg4stars-madrid) in Getafe, Madrid. The workshop was organized as part of the ESG4Stars project that aims to reduce the enviromental footprint of computational research workflows.
+
+      Within the first talk on "Galaxy for Bioimage Analysis: Workflows, Tools, and FAIR practice", he presented the [recent community paper on image analysis in Galaxy](/publications#kostrykin2026a). The second talk on "Galaxy Image Analysis: Efficient Tools and Methods for Sustainable Research" then was a deeper dive into Galaxy Image Analysis, which is a software suite for automated analysis of cell microscopy images. The talk widely followed the already accepted, but not yet published [paper on Galaxy Image Analysis](/publications#kostrykin2026b), that comprises tools for image pre-processing, cell segmentation, image registration, tracking, quantification, visualization, and other tasks. Use cases beyond cell microscopy were also presented, as well as a quantitative evaluation of the performance and computational efficiency.
+
+      In addition, Dr. Kostrykin led a hands-on training session in which participants created image analysis workflows themselves.
+
   - type: paper
     project: galaxy
     publication: kostrykin2026a
