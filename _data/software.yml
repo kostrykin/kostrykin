@@ -11,6 +11,7 @@ items:
     packages:
       - hub.docker.com/r/kostrykin/galaxy-image-analysis/tags
     publications:
+      - kostrykin2026b
       - kostrykin2026a
     text: |
       Galaxy Image Analysis is a software suite for auomated analysis of cell microscopy images.
@@ -28,6 +29,8 @@ items:
       - anaconda.org/bioconda/segmetrics
     documentation:
       - segmetrics.readthedocs.io
+    publications:
+      - kostrykin2026b
     text: |
       The segmetrics software package provides easy-to-use tools for evaluation of the performance of segmentation methods in biomedical image analysis and beyond, and to fasciliate the comparison of different methods by providing standardized implementations. The software supports 2-D image data and provides both a command-line interface and a Python API.
 
@@ -84,6 +87,8 @@ items:
     images:
       - /assets/libcarna-mip.png
       - /assets/libcarna-dvr.gif
+    publications:
+      - kostrykin2026b
     text: |
       LibCarna is an attempt to make the visualization of 3D image data in Jupyter Notebooks just as simple as it is for 2D images. It was developed with an emphasis on simplicity and flexibility. Under the hood, LibCarna is implemented in C++ using efficient OpenGL while also supporting headless rendering using EGL. Python bindings are provided.
 
