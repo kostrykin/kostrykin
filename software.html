@@ -24,6 +24,7 @@ permalink: /software/
 
                 <div class="col-12 col-md-7 col-lg-8 item-main">
 
+                    <a name="{{ item.title | slugify }}"></a>
                     <h4 class="card-title">{{ item.title }}</h4>
                     <h5 class="card-subtitle mb-2 text-body-secondary">{{ item.subtitle | markdownify | replace: '<p>', '<p class="card-text">' }}</h5>
 
