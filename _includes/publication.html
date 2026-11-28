@@ -1,7 +1,7 @@
 <span class="publication-authors">
     {% include publication-authors.html authors=include.publication.authors suffix=',' %}
 </span>
-<span class="publication-title">&ldquo;{{ include.publication.title }}<span class="nospace">,</span>&rdquo;</span>
+<span class="publication-title">&ldquo;{{ include.publication.title | replace: "~", "&nbsp;" }}<span class="nospace">,</span>&rdquo;</span>
 {% include publication-where.html publication=include.publication %}
 
 {% if include.publication.pages %}
